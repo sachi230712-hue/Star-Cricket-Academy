@@ -1,0 +1,992 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Star Cricket Academy | Sitapuri, New Delhi</title>
+    <meta
+      name="description"
+      content="Official single-page showcase and enquiry website for Star Cricket Academy in Sitapuri, New Delhi, featuring certified coaching, batch timings, gallery, and callback enquiry."
+    />
+    <meta property="og:title" content="Star Cricket Academy | Sitapuri, New Delhi" />
+    <meta
+      property="og:description"
+      content="Where future champions are built. NIS &amp; ASCA certified cricket coaching, Sunday to Wednesday morning and evening batches, and regular match exposure in Sitapuri, New Delhi."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- Athletic Display + Warm Legible Body Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- =========================================================
+         STICKY NAVIGATION BAR
+         ========================================================= -->
+    <header class="site-header" id="site-header">
+      <div class="container header-inner">
+        <!-- Zone 1: Brand Lockup -->
+        <a href="#home" class="brand-link" aria-label="Star Cricket Academy Home">
+          <span class="brand-logo-wrap">
+            <img
+              src="./logo.png"
+              alt="Star Cricket Academy logo"
+              width="42"
+              height="42"
+            />
+          </span>
+          <span class="brand-name">Star Cricket Academy</span>
+        </a>
+
+        <!-- Zone 2: Desktop Navigation Links -->
+        <nav class="desktop-nav" aria-label="Primary navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link is-active" data-nav-link>Home</a></li>
+            <li><a href="#coaches" class="nav-link" data-nav-link>Coaches</a></li>
+            <li><a href="#about" class="nav-link" data-nav-link>About Us</a></li>
+            <li><a href="#gallery" class="nav-link" data-nav-link>Gallery</a></li>
+            <li><a href="#contact" class="nav-link" data-nav-link>Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- Zone 3: Primary Header Action + Mobile Hamburger -->
+        <div class="header-actions">
+          <a href="#enquire" class="btn btn-nav-cta" data-nav-enquire>Enquire Now</a>
+
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            id="mobile-menu-toggle"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+            aria-controls="mobile-nav-drawer"
+          >
+            <span class="hamburger-bar" aria-hidden="true"></span>
+            <span class="hamburger-bar" aria-hidden="true"></span>
+            <span class="hamburger-bar" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Slide-Down Navigation Drawer -->
+      <nav
+        class="mobile-nav-drawer"
+        id="mobile-nav-drawer"
+        aria-label="Mobile navigation"
+        hidden
+      >
+        <div class="container mobile-nav-inner">
+          <a href="#home" class="mobile-nav-link" data-mobile-link>Home</a>
+          <a href="#coaches" class="mobile-nav-link" data-mobile-link>Coaches</a>
+          <a href="#about" class="mobile-nav-link" data-mobile-link>About Us</a>
+          <a href="#gallery" class="mobile-nav-link" data-mobile-link>Gallery</a>
+          <a href="#contact" class="mobile-nav-link" data-mobile-link>Contact</a>
+          <a href="#enquire" class="btn btn-nav-cta mobile-nav-cta" data-mobile-link>
+            Enquire Now
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- =========================================================
+           HERO SECTION (#home · Warm Cream)
+           ========================================================= -->
+      <section class="section section-cream hero-section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-text">
+            <p class="hero-eyebrow">Welcome to</p>
+            <h1 class="hero-title">Star Cricket Academy</h1>
+            <p class="hero-tagline">Where future champions are built.</p>
+            <p class="hero-description">
+              Structured cricket coaching, strength and conditioning, and real
+              tournament exposure in Sitapuri, New Delhi&mdash;guided by certified
+              coaches committed to building complete cricketers.
+            </p>
+          </div>
+
+          <div class="hero-media-frame">
+            <img
+              src="./hero-team.png"
+              alt="Star Cricket Academy squad posing together with their tournament trophy at the training nets"
+              class="hero-image"
+              width="1020"
+              height="560"
+            />
+          </div>
+
+          <div class="hero-actions">
+            <a href="#about" class="btn btn-primary">Know More</a>
+            <a href="#contact" class="btn btn-secondary">Contact Us</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           QUICK HIGHLIGHT STRIP (Directly below Hero)
+           ========================================================= -->
+      <section class="highlight-strip" aria-label="Academy highlights">
+        <div class="container highlight-strip-grid">
+          <div class="highlight-item">
+            <span class="highlight-title">NIS &amp; ASCA Certified</span>
+            <span class="highlight-detail">Qualified technical &amp; S&amp;C coaching</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Sunday &ndash; Wednesday</span>
+            <span class="highlight-detail">Morning &amp; evening training batches</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Regular Match Exposure</span>
+            <span class="highlight-detail">Practice games &amp; local tournaments</span>
+          </div>
+          <div class="highlight-item">
+            <span class="highlight-title">Sitapuri, New Delhi</span>
+            <span class="highlight-detail">Safe, disciplined ground near New Deep Public School</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           OUR COACHES SECTION (#coaches · Warm Sand)
+           ========================================================= -->
+      <section class="section section-sand" id="coaches">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Coaching Leadership</p>
+            <h2 class="section-title">Our Coaches</h2>
+            <p class="section-subtitle">
+              Train under dedicated mentors who combine national coaching
+              certifications with competitive domestic league experience.
+            </p>
+          </div>
+
+          <div class="coaches-grid">
+            <!-- Coach 1: Hasin Ali -->
+            <article class="coach-card reveal">
+              <div class="coach-photo-frame">
+                <img
+                  src="./coach-hasin.png"
+                  alt="Coach Hasin Ali in training jersey and white sun hat at the academy nets"
+                  class="coach-photo coach-photo-hasin"
+                  width="452"
+                  height="452"
+                  loading="lazy"
+                    />
+              </div>
+              <div class="coach-info">
+                <p class="coach-role">Head Coach</p>
+                <h3 class="coach-name">Hasin Ali</h3>
+                <ul class="coach-credentials">
+                  <li>NIS Certified Cricket Coach</li>
+                  <li>ASCA Level-1 S&amp;C Coach</li>
+                </ul>
+                <p class="coach-bio">
+                  Focuses on batting and bowling technique, structured strength and
+                  conditioning, and long-term athletic growth for junior and senior players.
+                </p>
+              </div>
+            </article>
+
+            <!-- Coach 2: Shamim Ali -->
+            <article class="coach-card reveal">
+              <div class="coach-photo-frame">
+                <img
+                  src="./coach-shamim.png"
+                  alt="Coach Shamim Ali wearing the Star Cricket Academy white jacket and sports cap"
+                  class="coach-photo coach-photo-shamim"
+                  width="619"
+                  height="405"
+                  loading="lazy"
+                    />
+              </div>
+              <div class="coach-info">
+                <p class="coach-role">Senior Cricket Coach</p>
+                <h3 class="coach-name">Shamim Ali</h3>
+                <ul class="coach-credentials">
+                  <li>Played UAE Domestic T20 &amp; T10 Leagues</li>
+                </ul>
+                <p class="coach-bio">
+                  Brings real match temperament, sharp fielding standards, and tactical
+                  game sense to help players perform confidently under pressure.
+                </p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ABOUT US SECTION (#about · Warm Cream)
+           ========================================================= -->
+      <section class="section section-cream" id="about">
+        <div class="container about-grid">
+          <div class="about-copy reveal">
+            <p class="section-kicker">Who We Are</p>
+            <h2 class="section-title">About Us</h2>
+            <p class="about-paragraph">
+              At Star Cricket Academy, we believe every aspiring cricketer deserves
+              structured coaching, honest feedback, and a ground environment that builds
+              character alongside skill. Located in Sitapuri Part II, New Delhi, our
+              academy welcomes young beginners and competitive players alike.
+            </p>
+            <p class="about-paragraph">
+              Every session balances core batting, bowling, and fielding fundamentals
+              with fitness conditioning and regular match situations. Our goal is to help
+              each student develop confidence, discipline, and game awareness that lasts
+              well beyond the boundary rope.
+            </p>
+          </div>
+
+          <div class="about-photos reveal">
+            <button
+              type="button"
+              class="about-photo-card"
+              data-lightbox-open="0"
+              aria-label="Open photo: Junior squad celebrating with tournament trophies"
+            >
+              <img
+                src="./gallery-1.png"
+                alt="Star Cricket Academy junior team sitting behind their tournament trophies and shields"
+                width="663"
+                height="426"
+                loading="lazy"
+                />
+            </button>
+            <button
+              type="button"
+              class="about-photo-card"
+              data-lightbox-open="7"
+              aria-label="Open photo: Coach Hasin Ali guiding junior cricketers during practice"
+            >
+              <img
+                src="./gallery-8.png"
+                alt="Coach Hasin Ali mentoring junior players during a team huddle on the ground"
+                width="482"
+                height="672"
+                loading="lazy"
+                />
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ACADEMY FEATURES SECTION (#features · Warm Sand)
+           ========================================================= -->
+      <section class="section section-sand" id="features">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Why Train With Us</p>
+            <h2 class="section-title">Star Cricket Academy&rsquo;s Features</h2>
+            <p class="section-subtitle">
+              A complete coaching framework built around technical mastery, physical
+              readiness, and competitive match experience.
+            </p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card reveal">
+              <span class="feature-index" aria-hidden="true">01</span>
+              <h3 class="feature-title">Professional Coaches</h3>
+              <p class="feature-text">
+                Direct mentorship from NIS and ASCA certified coaches who track every
+                player&rsquo;s batting stance, bowling action, and fielding technique
+                with individual attention.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-index" aria-hidden="true">02</span>
+              <h3 class="feature-title">Match Exposure &amp; Tournaments</h3>
+              <p class="feature-text">
+                Regular practice matches and inter-academy tournaments that teach match
+                temperament, game strategy, and calm decision-making under pressure.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-index" aria-hidden="true">03</span>
+              <h3 class="feature-title">Fitness &amp; Mental Conditioning</h3>
+              <p class="feature-text">
+                Age-appropriate agility, endurance, strength, and focus routines designed
+                to build resilient, injury-free athletes across every season.
+              </p>
+            </article>
+
+            <article class="feature-card reveal">
+              <span class="feature-index" aria-hidden="true">04</span>
+              <h3 class="feature-title">Safe &amp; Disciplined Environment</h3>
+              <p class="feature-text">
+                A respectful, well-supervised training culture grounded in punctuality,
+                teamwork, and sportsmanship that parents can trust completely.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           BATCHES SECTION (#batches · Warm Cream · Rounded Rect Cards)
+           ========================================================= -->
+      <section class="section section-cream" id="batches">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Training Schedule</p>
+            <h2 class="section-title">Batches</h2>
+            <p class="section-subtitle">
+              Flexible morning and evening training sessions running four days a week
+              from Sunday to Wednesday.
+            </p>
+          </div>
+
+          <div class="batches-grid">
+            <!-- Morning Batch Card -->
+            <article class="batch-card reveal">
+              <p class="batch-days">Sunday &ndash; Wednesday</p>
+              <h3 class="batch-title">Morning Batch</h3>
+              <p class="batch-time">8:30 AM &ndash; 11:30 AM</p>
+              <p class="batch-description">
+                Three focused hours of warm-up conditioning, technical net practice, and
+                fielding drills in fresh morning ground conditions.
+              </p>
+              <button
+                type="button"
+                class="btn btn-primary batch-cta"
+                data-select-batch="Morning Batch (8:30 AM – 11:30 AM)"
+              >
+                Enquire for Morning Batch
+              </button>
+            </article>
+
+            <!-- Evening Batch Card -->
+            <article class="batch-card reveal">
+              <p class="batch-days">Sunday &ndash; Wednesday</p>
+              <h3 class="batch-title">Evening Batch</h3>
+              <p class="batch-time">4:00 PM &ndash; 7:00 PM</p>
+              <p class="batch-description">
+                Structured after-school coaching featuring skill drills, open-net match
+                scenarios, and team fielding sessions.
+              </p>
+              <button
+                type="button"
+                class="btn btn-primary batch-cta"
+                data-select-batch="Evening Batch (4:00 PM – 7:00 PM)"
+              >
+                Enquire for Evening Batch
+              </button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           GALLERY SECTION (#gallery · Warm Sand · 12-Photo 3x4 Grid)
+           ========================================================= -->
+      <section class="section section-sand" id="gallery">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Life at the Academy</p>
+            <h2 class="section-title">Gallery</h2>
+            <p class="section-subtitle">
+              Snapshots from daily net sessions, tournament victories, and squad
+              mentoring moments. Select any photo to view it larger.
+            </p>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid">
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="0"
+              data-caption="Junior squad displaying tournament trophies and winner shields"
+              aria-label="View photo 1 of 12: Junior squad displaying tournament trophies and winner shields"
+            >
+              <img
+                src="./gallery-1.png"
+                alt="Star Cricket Academy junior squad sitting with tournament trophies and shields"
+                width="663"
+                height="426"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="1"
+              data-caption="Coaches Shamim Ali and Hasin Ali with academy players on match day"
+              aria-label="View photo 2 of 12: Coaches Shamim Ali and Hasin Ali with academy players on match day"
+            >
+              <img
+                src="./gallery-2.png"
+                alt="Coaches Shamim Ali and Hasin Ali standing alongside two young cricketers on the pitch"
+                class="img-pos-top"
+                width="519"
+                height="588"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="2"
+              data-caption="Running between the wickets and agility drills at the nets"
+              aria-label="View photo 3 of 12: Running between the wickets and agility drills at the nets"
+            >
+              <img
+                src="./gallery-3.png"
+                alt="Young cricketer in white academy kit sprinting with a bat during fitness drills"
+                class="img-pos-top"
+                width="529"
+                height="670"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="3"
+              data-caption="Academy batter raising the bat to celebrate a match milestone"
+              aria-label="View photo 4 of 12: Academy batter raising the bat to celebrate a match milestone"
+            >
+              <img
+                src="./gallery-4.png"
+                alt="Batsman in white kit raising his bat in celebration at the crease"
+                class="img-pos-top"
+                width="527"
+                height="640"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="4"
+              data-caption="One-on-one batting and bowling guidance during outdoor turf practice"
+              aria-label="View photo 5 of 12: One-on-one batting and bowling guidance during outdoor turf practice"
+            >
+              <img
+                src="./gallery-5.png"
+                alt="Cricketer in blue jersey with pads and bat walking onto the pitch beside Coach Hasin Ali"
+                class="img-pos-top"
+                width="499"
+                height="658"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item reveal"
+              data-gallery-index="5"
+              data-caption="Full evening training squad gathered after an inspiring guest interaction"
+              aria-label="View photo 6 of 12: Full evening training squad gathered after an inspiring guest interaction"
+            >
+              <img
+                src="./gallery-6.png"
+                alt="Large group of Star Cricket Academy players posing together at the floodlit nets"
+                width="797"
+                height="483"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="6"
+              data-caption="Match-kit warm-up and pre-session briefing at the practice nets"
+              aria-label="View photo 7 of 12: Match-kit warm-up and pre-session briefing at the practice nets"
+              hidden
+            >
+              <img
+                src="./gallery-7.png"
+                alt="Coach and players in red and black academy jerseys greeting each other before net practice"
+                class="img-pos-top"
+                width="522"
+                height="618"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="7"
+              data-caption="Coach Hasin Ali sharing tactical insights with junior players in a team huddle"
+              aria-label="View photo 8 of 12: Coach Hasin Ali sharing tactical insights with junior players in a team huddle"
+              hidden
+            >
+              <img
+                src="./gallery-8.png"
+                alt="Coach Hasin Ali in red polo speaking intently with junior players during practice"
+                class="img-pos-top"
+                width="482"
+                height="672"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="8"
+              data-caption="Champions squad celebrating with gold medals and tournament trophies"
+              aria-label="View photo 9 of 12: Champions squad celebrating with gold medals and tournament trophies"
+              hidden
+            >
+              <img
+                src="./gallery-9.png"
+                alt="Star Cricket Academy winning squad and coach seated with gold medals and trophies"
+                width="931"
+                height="605"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="9"
+              data-caption="Coach Hasin Ali with junior award winners holding tournament trophies and shields"
+              aria-label="View photo 10 of 12: Coach Hasin Ali with junior award winners holding tournament trophies and shields"
+              hidden
+            >
+              <img
+                src="./gallery-10.png"
+                alt="Coach Hasin Ali standing behind four junior cricketers holding tournament trophies and runner-up shields"
+                class="img-pos-top"
+                width="527"
+                height="662"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="10"
+              data-caption="Sprint and agility cone conditioning session beside the academy practice nets"
+              aria-label="View photo 11 of 12: Sprint and agility cone conditioning session beside the academy practice nets"
+              hidden
+            >
+              <img
+                src="./gallery-11.png"
+                alt="Academy cricketer in white jersey number 24 sprinting past training cones near the practice nets"
+                class="img-pos-top"
+                width="528"
+                height="671"
+                loading="lazy"
+                />
+            </button>
+
+            <button
+              type="button"
+              class="gallery-item gallery-item-extra"
+              data-gallery-index="11"
+              data-caption="Full Star Cricket Academy squad lined up in whites before an outdoor match"
+              aria-label="View photo 12 of 12: Full Star Cricket Academy squad lined up in whites before an outdoor match"
+              hidden
+            >
+              <img
+                src="./gallery-12.png"
+                alt="Star Cricket Academy players lined up neatly in white cricket kits on a green turf ground"
+                class="img-pos-top"
+                width="514"
+                height="694"
+                loading="lazy"
+                />
+            </button>
+          </div>
+
+          <div class="gallery-footer">
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="gallery-toggle-btn"
+              aria-expanded="false"
+              aria-controls="gallery-grid"
+            >
+              View More
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           CONTACT US SECTION (#contact · Warm Cream · 2x2 Grid)
+           ========================================================= -->
+      <section class="section section-cream" id="contact">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="section-kicker">Get In Touch</p>
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">
+              Visit our ground in Sitapuri or connect with our coaching team directly by
+              phone, WhatsApp, or Instagram.
+            </p>
+          </div>
+
+          <div class="contact-details reveal">
+            <article class="contact-block">
+              <h3 class="contact-label">Ground Address</h3>
+              <p class="contact-value">
+                B-Block Sitapuri Part II, Near New Deep Public School,<br />
+                New Delhi &ndash; 110045
+              </p>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=New+Deep+Public+School,+B-Block,+Sitapuri+Part+II,+New+Delhi+110045"
+                class="btn btn-secondary contact-inline-btn"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Get Directions
+              </a>
+            </article>
+
+            <article class="contact-block">
+              <h3 class="contact-label">Phone &amp; WhatsApp</h3>
+              <p class="contact-value tabular-nums">
+                <a href="tel:+919871055575" class="contact-link">+91 9871055575</a>
+              </p>
+              <p class="contact-helper">
+                Call directly or chat on
+                <a
+                  href="https://wa.me/919871055575"
+                  class="contact-text-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  WhatsApp
+                </a>
+                for admission enquiries.
+              </p>
+            </article>
+
+            <article class="contact-block">
+              <h3 class="contact-label">Instagram</h3>
+              <p class="contact-value">
+                <a
+                  href="https://www.instagram.com/starcricketacademy11?hvrq=MXRtaHRqaWo5NmZoNQ=="
+                  class="contact-link"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  @starcricketacademy11
+                </a>
+              </p>
+              <p class="contact-helper">
+                Follow daily practice highlights, match updates, and tournament results.
+              </p>
+            </article>
+
+            <article class="contact-block">
+              <h3 class="contact-label">Training Days</h3>
+              <p class="contact-value">Sunday &ndash; Wednesday</p>
+              <p class="contact-helper tabular-nums">
+                Morning: 8:30 AM &ndash; 11:30 AM &middot; Evening: 4:00 PM &ndash; 7:00 PM
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- =========================================================
+           ENQUIRE NOW SECTION (#enquire · Warm Sand · Callback Form)
+           ========================================================= -->
+      <section class="section section-sand" id="enquire">
+        <div class="container">
+          <div class="section-header enquiry-section-header reveal">
+            <p class="section-kicker">Admissions &amp; Trials</p>
+            <h2 class="section-title">Enquire Now</h2>
+            <p class="section-subtitle">
+              Share your details to schedule a trial session or check availability for our
+              morning and evening training batches.
+            </p>
+          </div>
+
+          <div class="enquiry-card reveal">
+            <div id="enquiry-form-header">
+              <h3 class="enquiry-heading">Request a Call Back</h3>
+              <p class="enquiry-subtext">
+                Fill in your details below and our coaching team will get in touch shortly.
+              </p>
+            </div>
+
+            <form id="enquiry-form" novalidate>
+              <div class="form-group">
+                <label for="full-name" class="form-label">
+                  Your Name <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <input
+                  type="text"
+                  id="full-name"
+                  name="fullName"
+                  class="form-input"
+                  placeholder="e.g. Aarav Sharma"
+                  autocomplete="name"
+                  required
+                />
+                <p class="field-error" id="error-fullName" role="alert"></p>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="mobile-number" class="form-label">
+                    Mobile Number <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="tel"
+                    id="mobile-number"
+                    name="mobileNumber"
+                    class="form-input tabular-nums"
+                    placeholder="10-digit mobile number"
+                    inputmode="numeric"
+                    autocomplete="tel"
+                    required
+                  />
+                  <p class="field-error" id="error-mobileNumber" role="alert"></p>
+                </div>
+
+                <div class="form-group">
+                  <label for="player-age" class="form-label">
+                    Age <span class="required-mark" aria-hidden="true">*</span>
+                  </label>
+                  <input
+                    type="number"
+                    id="player-age"
+                    name="age"
+                    class="form-input tabular-nums"
+                    placeholder="e.g. 14"
+                    min="4"
+                    max="60"
+                    required
+                  />
+                  <p class="field-error" id="error-age" role="alert"></p>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred-batch" class="form-label">
+                  Preferred Batch <span class="required-mark" aria-hidden="true">*</span>
+                </label>
+                <select
+                  id="preferred-batch"
+                  name="preferredBatch"
+                  class="form-input form-select"
+                  required
+                >
+                  <option value="">Select a preferred batch</option>
+                  <option value="Morning Batch (8:30 AM – 11:30 AM)">
+                    Morning Batch (8:30 AM &ndash; 11:30 AM &middot; Sun&ndash;Wed)
+                  </option>
+                  <option value="Evening Batch (4:00 PM – 7:00 PM)">
+                    Evening Batch (4:00 PM &ndash; 7:00 PM &middot; Sun&ndash;Wed)
+                  </option>
+                  <option value="Either / Flexible">Either / Flexible</option>
+                </select>
+                <p class="field-error" id="error-preferredBatch" role="alert"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="enquiry-query" class="form-label">
+                  Query <span class="optional-label">(Optional)</span>
+                </label>
+                <textarea
+                  id="enquiry-query"
+                  name="query"
+                  class="form-input form-textarea"
+                  rows="3"
+                  placeholder="Share your cricket experience, trial date preference, or any questions..."
+                ></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full">
+                Send Request
+              </button>
+            </form>
+
+            <!-- Validated Instant Confirmation + Pre-filled WhatsApp Handoff -->
+            <div
+              class="confirmation-panel"
+              id="enquiry-confirmation"
+              role="status"
+              aria-live="polite"
+              hidden
+            >
+              <p class="confirmation-kicker">Enquiry Received</p>
+              <h4 class="confirmation-title">Thank you for enquiring!</h4>
+              <p class="confirmation-copy">
+                Your callback request has been validated. For an immediate response
+                from our coaching desk, tap below to send these exact details directly
+                to our WhatsApp inbox.
+              </p>
+
+              <dl class="confirmation-summary" id="confirmation-summary"></dl>
+
+              <div class="confirmation-actions">
+                <a
+                  href="https://wa.me/919871055575"
+                  id="whatsapp-handoff-link"
+                  class="btn btn-primary btn-full"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  Send Details on WhatsApp
+                </a>
+                <button
+                  type="button"
+                  id="enquiry-reset-btn"
+                  class="btn btn-secondary btn-full"
+                >
+                  Send Another Enquiry
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- =========================================================
+         FOOTER (#4c191b Deep Burgundy · All 7 Working Section Links)
+         ========================================================= -->
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div class="footer-brand">
+          <div class="footer-logo-row">
+            <span class="footer-logo-medallion">
+              <img
+                src="./logo.png"
+                alt="Star Cricket Academy emblem"
+                width="56"
+                height="56"
+                loading="lazy"
+                />
+            </span>
+            <div>
+              <p class="footer-brand-name">Star Cricket Academy</p>
+              <p class="footer-tagline">Where future champions are built.</p>
+            </div>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h2 class="footer-heading">Quick Links</h2>
+          <ul class="footer-links-list">
+            <li><a href="#home" class="footer-link">Home</a></li>
+            <li><a href="#coaches" class="footer-link">Coaches</a></li>
+            <li><a href="#about" class="footer-link">About Us</a></li>
+            <li><a href="#features" class="footer-link">Features</a></li>
+            <li><a href="#batches" class="footer-link">Batches</a></li>
+            <li><a href="#gallery" class="footer-link">Gallery</a></li>
+            <li><a href="#contact" class="footer-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-contact">
+          <h2 class="footer-heading">Academy Ground</h2>
+          <p class="footer-address">
+            B-Block Sitapuri Part II, Near New Deep Public School, New Delhi &ndash; 110045
+          </p>
+          <p class="footer-contact-line tabular-nums">
+            Phone: <a href="tel:+919871055575" class="footer-link">+91 9871055575</a>
+          </p>
+          <p class="footer-contact-line">
+            Instagram:
+            <a
+              href="https://www.instagram.com/starcricketacademy11?hvrq=MXRtaHRqaWo5NmZoNQ=="
+              class="footer-link"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              @starcricketacademy11
+            </a>
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container footer-bottom-inner">
+          <p>&copy; <span id="current-year">2026</span> Star Cricket Academy, New Delhi. All rights reserved.</p>
+          <p>Sunday &ndash; Wednesday &middot; Morning &amp; Evening Batches</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- =========================================================
+         GALLERY LIGHTBOX MODAL (Keyboard & Screen-Reader Accessible)
+         ========================================================= -->
+    <div
+      class="lightbox"
+      id="gallery-lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      hidden
+    >
+      <div class="lightbox-backdrop" data-lightbox-close></div>
+      <div class="lightbox-content">
+        <div class="lightbox-topbar">
+          <span class="lightbox-counter tabular-nums" id="lightbox-counter">1 / 12</span>
+          <button
+            type="button"
+            class="lightbox-close-btn"
+            id="lightbox-close-btn"
+            aria-label="Close photo viewer"
+            data-lightbox-close
+          >
+            &times;
+          </button>
+        </div>
+
+        <div class="lightbox-stage">
+          <button
+            type="button"
+            class="lightbox-nav-btn lightbox-prev"
+            id="lightbox-prev-btn"
+            aria-label="Previous photo"
+          >
+            &#8249;
+          </button>
+
+          <figure class="lightbox-figure">
+            <img
+              src="./gallery-1.png"
+              alt=""
+              id="lightbox-image"
+              class="lightbox-image"
+            />
+            <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+          </figure>
+
+          <button
+            type="button"
+            class="lightbox-nav-btn lightbox-next"
+            id="lightbox-next-btn"
+            aria-label="Next photo"
+          >
+            &#8250;
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Scripts -->
+    <script defer src="./enquiry.js"></script>
+    <script defer src="./script.js"></script>
+  </body>
+</html>
